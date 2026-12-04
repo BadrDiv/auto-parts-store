@@ -1,0 +1,19 @@
+# ملفات البيئة والأسرار
+.env
+
+# قواعد بيانات SQLite المحلية
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# صور المحلات والقطع المرفوعة محلياً (نبقي المجلد فارغاً بـ .gitkeep)
+images/uploads/*
+!images/uploads/.gitkeep
+
+# ملفات النظام والمحرر
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
